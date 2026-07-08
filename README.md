@@ -24,13 +24,13 @@ Payments and credits stay negative. Purchases stay positive.
 Open Command Prompt or PowerShell and run:
 
 ```powershell
-python td_visa_pdf_to_csv.py "D_CASH_BACK_VISA_INFINITE__CARD_3307_Aug_05-2025.pdf"
+python td_visa_pdf_to_csv.py "TD_CASH_BACK_VISA_INFINITE__CARD_1234_Aug_05-2025.pdf"
 ```
 
 That writes:
 
 ```text
-TD_CASH_BACK_VISA_INFINITE__CARD_3307_Aug_05-2025.csv
+TD_CASH_BACK_VISA_INFINITE__CARD_1234_Aug_05-2025.csv
 ```
 
 ## Convert A Folder Of PDFs
